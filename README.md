@@ -76,6 +76,7 @@
 * **[Hey](https://github.com/popsiclelmlm/Hey)** - 基于 Xray（主）与 sing-box 内核的鸿蒙原生客户端
 * **[Bettbox](https://github.com/htoay/Bettbox)** - 第三方 Bettbox 鸿蒙移植版
 * **[FlClash](https://github.com/tljk/FlClash-ohos)** - 第三方 FlClash 鸿蒙移植版，基于 ClashMeta 内核
+* **[ArkClash](https://github.com/VOD-Studio/ArkClash)** ([官网](https://vod-studio.github.io/ArkClash/)) - 基于 mihomo 内核的鸿蒙原生客户端（未签名 HAP，需自行签名安装）
 
 ## TV / 电视端 (Apple TV & Android TV)
 
