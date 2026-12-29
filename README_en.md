@@ -80,6 +80,7 @@ This is a curated collection of proxy clients, providing clear, professional, an
 * **[Hey](https://github.com/popsiclelmlm/Hey)** - Native HarmonyOS client with Xray (primary) and sing-box cores
 * **[Bettbox](https://github.com/htoay/Bettbox)** - Third-party HarmonyOS port of Bettbox
 * **[FlClash](https://github.com/tljk/FlClash-ohos)** - Third-party HarmonyOS port of FlClash, based on the ClashMeta core
+* **[FlClash for HarmonyOS (se-planet)](https://github.com/se-planet/FlClash-HarmonyOS)** - Independent community port powered by Concord, with per-app routing, subscription previews and rollback (HarmonyOS 7 ARM64, unsigned HAP requiring local signing)
 * **[ArkClash](https://github.com/VOD-Studio/ArkClash)** ([Official Website](https://vod-studio.github.io/ArkClash/)) - Native HarmonyOS client powered by mihomo (unsigned HAP; sign it yourself)
 
 ## TV / TV Box (Apple TV & Android TV)
